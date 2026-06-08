@@ -1,0 +1,8 @@
+/gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+data/
+uploads/
+build/
+.gradle/
+node_modules/
